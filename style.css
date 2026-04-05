@@ -1,0 +1,74 @@
+/* Configurações Gerais */
+body {
+    background-color: #c8b38a; /* Mantive sua cor, mas em Hexadecimal */
+    color: #3f341b;
+    font-family: 'Open Sans', sans-serif; /* Fonte para o corpo do texto */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1000px;
+    padding: 40px;
+    gap: 50px;
+}
+
+/* Títulos */
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+strong {
+    color: #be3030;
+}
+
+/* Parágrafos */
+p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Estilizando o link como um Botão */
+.botao-instagram {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #be3030;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.botao-instagram:hover {
+    background-color: #8e2424;
+}
+
+/* Imagem */
+.imagem-principal {
+    width: 350px; /* Aumentei um pouco para dar destaque */
+    height: auto;
+    border-radius: 15px; /* Bordas arredondadas ficam mais modernas */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2); /* Sombra suave */
+}
+
+/* Responsividade: para celulares */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .imagem-principal {
+        width: 80%;
+    }
+}
